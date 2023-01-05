@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SelfTestActivity">
+
+    <Button
+        android:id="@+id/button_selfTest_codeSign"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="完整性测试"
+        android:textSize="18sp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp" />
+
+    <Button
+        android:id="@+id/button_selfTest_rand"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="随机数自检"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_selfTest_codeSign"
+        android:layout_marginTop="60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp" />
+
+    <Button
+        android:id="@+id/button_selfTest_Sm2"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM2签名自检"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/button_selfTest_rand"
+        android:layout_marginBottom="0dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp" />
+
+    <Button
+        android:id="@+id/button_selfTest_Sm3"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM3算法自检"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/button_selfTest_rand"
+        android:layout_marginBottom="-60dp"
+        android:layout_alignLeft="@id/button_selfTest_rand"
+        android:layout_marginLeft="0dp" />
+
+    <Button
+        android:id="@+id/button_selfTest_Sm4"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM4算法自检"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/button_selfTest_Sm3"
+        android:layout_marginBottom="0dp"
+        android:layout_alignLeft="@id/button_selfTest_Sm2"
+        android:layout_marginLeft="0dp" />
+
+    <Button
+        android:id="@+id/button_selfTest_Sm2Encrypt"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/button_selfTest_Sm3"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="-60dp"
+        android:text="SM2加密算法自检"
+        android:textSize="18sp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_selfTest_createRand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/button_selfTest_Sm2Encrypt"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/button_selfTest_Sm2Encrypt"
+        android:layout_marginBottom="-80dp"
+        android:text="生成随机数"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/textView_selfTest_size"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="文件大小："
+        android:textSize="18sp"
+        android:layout_alignLeft="@+id/checkbox_selfTest_createRand"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/checkbox_selfTest_createRand"
+        android:layout_marginBottom="-40dp"
+        android:enabled="false"/>
+
+    <EditText
+        android:id="@+id/editText_selfTest_size"
+        android:layout_width="160dp"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:layout_alignBottom="@id/textView_selfTest_size"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/textView_selfTest_size"
+        android:layout_marginLeft="100dp"
+        android:enabled="false" />
+
+    <TextView
+        android:id="@+id/textView_selfTest_sizeUnit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/editText_selfTest_size"
+        android:layout_alignBottom="@+id/textView_selfTest_size"
+        android:layout_marginLeft="165dp"
+        android:layout_marginBottom="0dp"
+        android:enabled="false"
+        android:text="KBytes"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView_selfTest_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="文件个数："
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_selfTest_size"
+        android:layout_marginBottom="-60dp"
+        android:layout_alignLeft="@id/textView_selfTest_size"
+        android:layout_marginLeft="0dp"
+        android:enabled="false" />
+
+    <EditText
+        android:id="@+id/editText_selfTest_count"
+        android:layout_width="160dp"
+        android:layout_height="44dp"
+        android:inputType="number"
+        android:layout_alignBottom="@id/textView_selfTest_count"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_selfTest_size"
+        android:layout_marginLeft="0dp"
+        android:enabled="false" />
+
+    <Button
+        android:id="@+id/button_selfTest_create"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="生成随机数测试文件"
+        android:textSize="20sp"
+        android:layout_alignBottom="@id/textView_selfTest_count"
+        android:layout_marginBottom="-60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="40dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="40dp"
+        android:enabled="false" />
+
+    <TextView
+        android:id="@+id/textView_selfTest_rndStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignBottom="@id/button_selfTest_create"
+        android:layout_marginLeft="40dp"
+        android:layout_marginRight="40dp"
+        android:layout_marginBottom="-80dp"
+        android:textAlignment="center"
+        android:text=""
+        android:textSize="18sp" />
+
+</android.widget.RelativeLayout>

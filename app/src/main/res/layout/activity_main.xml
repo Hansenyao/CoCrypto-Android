@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:tooltipText="@string/app_name"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/button_main_selfTest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="自检测试"
+        android:textSize="20sp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="80dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="30dp"
+        android:visibility="visible"/>
+
+    <Button
+        android:id="@+id/button_login"
+        android:layout_width="125dp"
+        android:layout_height="64dp"
+        android:text="登录"
+        android:textSize="20sp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="180dp" />
+
+    <Button
+        android:id="@+id/button_regist"
+        android:layout_width="125dp"
+        android:layout_height="64dp"
+        android:text="注册"
+        android:textSize="20sp"
+        android:layout_alignTop="@+id/button_login"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="30dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_main_setting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp"
+        android:layout_alignTop="@+id/button_login"
+        android:layout_marginTop="100dp"
+        android:text="设置服务器信息"
+        android:textSize="16sp" />
+<!--
+    <TextView
+        android:id="@+id/textView_main_appUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="App Url："
+        android:textSize="16sp"
+        android:layout_alignLeft="@+id/checkbox_main_setting"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/checkbox_main_setting"
+        android:layout_marginBottom="-30dp"
+        android:visibility="invisible"/>
+
+    <EditText
+        android:id="@+id/editText_main_appUrl"
+        android:layout_width="180dp"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_appUrl"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/textView_main_appUrl"
+        android:layout_marginLeft="100dp"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/textView_main_appCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="App Code："
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_appUrl"
+        android:layout_marginBottom="-30dp"
+        android:layout_alignLeft="@id/textView_main_appUrl"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+
+    <EditText
+        android:id="@+id/editText_main_appCode"
+        android:layout_width="180dp"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_appCode"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_main_appUrl"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/textView_main_appSecret"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="App Secret："
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_appCode"
+        android:layout_marginBottom="-30dp"
+        android:layout_alignLeft="@id/textView_main_appCode"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+
+    <EditText
+        android:id="@+id/editText_main_appSecret"
+        android:layout_width="180dp"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_appSecret"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_main_appCode"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/textView_main_sdkUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Server Url："
+        android:textSize="16sp"
+        android:layout_alignLeft="@+id/textView_main_appSecret"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/textView_main_appSecret"
+        android:layout_marginBottom="-30dp"
+        android:visibility="invisible"/>
+
+    <EditText
+        android:id="@+id/editText_main_sdkUrl"
+        android:layout_width="180dp"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_sdkUrl"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/textView_main_sdkUrl"
+        android:layout_marginLeft="100dp"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/textView_main_sdkCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SDK Code："
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_sdkUrl"
+        android:layout_marginBottom="-30dp"
+        android:layout_alignLeft="@id/textView_main_sdkUrl"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+
+    <EditText
+        android:id="@+id/editText_main_sdkCode"
+        android:layout_width="180dp"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_sdkCode"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_main_sdkUrl"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/textView_main_sdkSecret"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SDK Secret："
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_sdkCode"
+        android:layout_marginBottom="-30dp"
+        android:layout_alignLeft="@id/textView_main_sdkCode"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+
+    <EditText
+        android:id="@+id/editText_main_sdkSecret"
+        android:layout_width="180dp"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_sdkSecret"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_main_sdkCode"
+        android:layout_marginLeft="0dp"
+        android:visibility="invisible" />
+-->
+
+    <TextView
+        android:id="@+id/textView_main_appUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="管理端Url："
+        android:textSize="16sp"
+        android:layout_alignLeft="@+id/checkbox_main_setting"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/checkbox_main_setting"
+        android:layout_marginBottom="-40dp"
+        android:visibility="invisible"/>
+
+    <EditText
+        android:id="@+id/editText_main_appUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_appUrl"
+        android:layout_marginBottom="-50dp"
+        android:layout_alignLeft="@id/textView_main_appUrl"
+        android:layout_marginLeft="0dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/textView_main_sdkUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="服务端Url："
+        android:textSize="16sp"
+        android:layout_alignLeft="@+id/textView_main_appUrl"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/editText_main_appUrl"
+        android:layout_marginBottom="-40dp"
+        android:visibility="invisible"/>
+
+    <EditText
+        android:id="@+id/editText_main_sdkUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:inputType="text"
+        android:textSize="16sp"
+        android:layout_alignBottom="@id/textView_main_sdkUrl"
+        android:layout_marginBottom="-50dp"
+        android:layout_alignLeft="@id/textView_main_sdkUrl"
+        android:layout_marginLeft="0dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:visibility="invisible" />
+
+    <Button
+        android:id="@+id/button_main_setting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="保存设置"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/textView_main_sdkUrl"
+        android:layout_marginTop="80dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="120dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="120dp"
+        android:visibility="invisible"/>
+
+    <TextView
+        android:id="@+id/textView_main_verison"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="协同签名客户端密码模块\n版本：AEGIS-CLIENT-001 V1.0.0"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:layout_marginBottom="20dp"
+        android:visibility="visible"/>
+
+
+</android.widget.RelativeLayout>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PerformanceTestActivity">
+
+    <Button
+        android:id="@+id/button_performanceTest_keyPair"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM2协同密钥对生成"
+        android:textSize="18sp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp" />
+
+    <Button
+        android:id="@+id/button_performanceTest_coSign"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="SM2协同签名"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_keyPair"
+        android:layout_marginTop="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp" />
+
+    <Button
+        android:id="@+id/button_performanceTest_verify"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="SM2验签"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_coSign"
+        android:layout_marginTop="0dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp" />
+
+    <Button
+        android:id="@+id/button_performanceTest_Sm2Encrypt"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="SM2加密"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_coSign"
+        android:layout_marginTop="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp" />
+
+    <Button
+        android:id="@+id/button_performanceTest_sm3"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="SM3数据杂凑"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_Sm2Encrypt"
+        android:layout_marginTop="0dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp" />
+
+    <Button
+        android:id="@+id/button_performanceTest_sm4_ecb_encrypt"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM4-ECB加密"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_sm3"
+        android:layout_marginTop="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:visibility="visible"/>
+
+    <Button
+        android:id="@+id/button_performanceTest_sm4_cbc_encrypt"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM4-CBC加密"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_sm4_ecb_encrypt"
+        android:layout_marginTop="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:visibility="visible"/>
+
+    <Button
+        android:id="@+id/button_performanceTest_sm4_ecb_decrypt"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM4-ECB解密"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_sm4_cbc_encrypt"
+        android:layout_marginTop="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:visibility="visible"/>
+
+    <Button
+        android:id="@+id/button_performanceTest_sm4_cbc_decrypt"
+        android:layout_width="155dp"
+        android:layout_height="wrap_content"
+        android:text="SM4-CBC解密"
+        android:textSize="18sp"
+        android:layout_alignTop="@+id/button_performanceTest_sm4_ecb_decrypt"
+        android:layout_marginTop="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:visibility="visible"/>
+
+    <TextView
+        android:id="@+id/textView_performanceTest_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/button_performanceTest_sm4_cbc_decrypt"
+        android:layout_alignBottom="@+id/button_performanceTest_sm4_cbc_decrypt"
+        android:layout_marginLeft="-5dp"
+        android:layout_marginBottom="-40dp"
+        android:enabled="true"
+        android:text="测试项目："
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView_performanceTest_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="总次数："
+        android:textSize="18sp"
+        android:layout_alignLeft="@+id/textView_performanceTest_info"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/textView_performanceTest_info"
+        android:layout_marginBottom="-40dp"
+        android:enabled="true"/>
+
+    <TextView
+        android:id="@+id/textView_performanceTest_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="总时间："
+        android:textSize="18sp"
+        android:layout_alignLeft="@+id/textView_performanceTest_count"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/textView_performanceTest_count"
+        android:layout_marginBottom="-40dp"
+        android:enabled="true"/>
+
+    <TextView
+        android:id="@+id/textView_performanceTest_tps"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TPS/速度："
+        android:textSize="18sp"
+        android:layout_alignLeft="@+id/textView_performanceTest_time"
+        android:layout_marginLeft="0dp"
+        android:layout_alignBottom="@+id/textView_performanceTest_time"
+        android:layout_marginBottom="-40dp"
+        android:enabled="true"/>
+
+</android.widget.RelativeLayout>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CertActivity">
+
+    <ListView
+        android:id="@+id/listView_cert_info"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:textSize="20sp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:background="#C5C1C1" />
+
+    <Button
+        android:id="@+id/button_cert_selfTest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="自检测试"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/listView_cert_info"
+        android:layout_marginBottom="-80dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp" />
+
+    <Button
+        android:id="@+id/button_cert_sign"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="签名验签"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/listView_cert_info"
+        android:layout_marginBottom="-80dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="30dp" />
+
+    <Button
+        android:id="@+id/button_cert_digest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="杂凑运算"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/button_cert_selfTest"
+        android:layout_marginBottom="-60dp"
+        android:layout_alignLeft="@id/button_cert_selfTest"
+        android:layout_marginLeft="0dp" />
+
+    <Button
+        android:id="@+id/button_cert_performanceTest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="性能测试"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/button_cert_digest"
+        android:layout_marginBottom="0dp"
+        android:layout_alignLeft="@id/button_cert_sign"
+        android:layout_marginLeft="0dp" />
+    <!--
+        <Button
+            android:id="@+id/button_cert_symm"
+            android:layout_width="155dp"
+            android:layout_height="wrap_content"
+            android:text="对称加密"
+            android:textSize="18sp"
+            android:layout_alignTop="@+id/button_cert_digest"
+            android:layout_marginTop="80dp"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="20dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="20dp"
+            android:visibility="invisible"/>
+    -->
+    <Button
+        android:id="@+id/button_cert_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="状态查询"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/button_cert_digest"
+        android:layout_marginBottom="-60dp"
+        android:layout_alignLeft="@id/button_cert_digest"
+        android:layout_marginLeft="0dp" />
+
+    <Button
+        android:id="@+id/button_cert_reset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="模块置零"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/button_cert_status"
+        android:layout_marginBottom="0dp"
+        android:layout_alignLeft="@id/button_cert_performanceTest"
+        android:layout_marginLeft="0dp" />
+
+</android.widget.RelativeLayout>

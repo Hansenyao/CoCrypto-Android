@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DigestActivity">
+
+    <TextView
+        android:id="@+id/textView_digest_data"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:text="原文数据:"
+        android:textSize="20sp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_digest_useZ"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/textView_digest_data"
+        android:layout_alignBottom="@+id/textView_digest_data"
+        android:layout_marginLeft="85dp"
+        android:layout_marginBottom="-12dp"
+        android:text="使用Z值"
+        android:textSize="14sp" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup_digest_encode"
+        android:contentDescription=""
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignBottom="@+id/textView_digest_data"
+        android:layout_marginBottom="-12dp"
+        android:layout_alignLeft="@+id/checkbox_digest_useZ"
+        android:layout_marginLeft="90dp">
+
+        <RadioButton
+            android:id="@+id/radioButton_digest_hex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HEX"
+            android:textSize="14sp"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/radioButton_digest_b64"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Base64"
+            android:textSize="14sp"/>
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/editText_digest_data"
+        android:layout_width="354dp"
+        android:layout_height="80dp"
+        android:ems="10"
+        android:gravity="start|top"
+        android:inputType="textMultiLine"
+        android:layout_alignTop="@+id/textView_digest_data"
+        android:layout_marginTop="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:background="#C5C1C1"/>
+
+    <TextView
+        android:id="@+id/textView_digest_pubKey"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="公钥："
+        android:textSize="20sp"
+        android:layout_alignTop="@+id/editText_digest_data"
+        android:layout_marginTop="100dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:enabled="false" />
+
+    <EditText
+        android:id="@+id/editText_digest_pubKey"
+        android:layout_width="355dp"
+        android:layout_height="60dp"
+        android:ems="10"
+        android:gravity="start|top"
+        android:inputType="textMultiLine"
+        android:layout_alignTop="@+id/textView_digest_pubKey"
+        android:layout_marginTop="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:background="#C5C1C1"
+        android:enabled="false"/>
+
+    <TextView
+        android:id="@+id/textView_digest_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID："
+        android:textSize="20sp"
+        android:layout_alignTop="@+id/editText_digest_pubKey"
+        android:layout_marginTop="80dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:enabled="false"/>
+
+    <EditText
+        android:id="@+id/editText_digest_id"
+        android:layout_width="355dp"
+        android:layout_height="40dp"
+        android:text="1234567812345678"
+        android:ems="10"
+        android:gravity="start|top"
+        android:inputType="textMultiLine"
+        android:layout_alignTop="@+id/textView_digest_id"
+        android:layout_marginTop="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:background="#C5C1C1"
+        android:enabled="false" />
+
+    <TextView
+        android:id="@+id/textView_digest_result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="签名结果："
+        android:textSize="20sp"
+        android:layout_alignTop="@+id/editText_digest_id"
+        android:layout_marginTop="80dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp" />
+
+    <EditText
+        android:id="@+id/editText_digest_result"
+        android:layout_width="355dp"
+        android:layout_height="80dp"
+        android:ems="10"
+        android:gravity="start|top"
+        android:inputType="textMultiLine"
+        android:layout_alignTop="@+id/textView_digest_result"
+        android:layout_marginTop="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:background="#C5C1C1"/>
+
+    <Button
+        android:id="@+id/button_digest_calc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="计算杂凑"
+        android:textSize="20sp"
+        android:layout_alignTop="@+id/editText_digest_result"
+        android:layout_marginTop="100dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="120dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="120dp" />
+
+
+</android.widget.RelativeLayout>

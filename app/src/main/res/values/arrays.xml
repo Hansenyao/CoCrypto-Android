@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="credType">
+        <item>请选择</item>
+        <item>居民身份证</item>
+    </string-array>
+    <string-array name="symmAlg">
+        <item>SM4-ECB</item>
+        <item>SM4-CBC</item>
+    </string-array>
+</resources>

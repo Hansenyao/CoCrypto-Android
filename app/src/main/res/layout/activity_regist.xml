@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegistActivity">
+
+    <TextView
+        android:id="@+id/textView_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="姓       名:"
+        android:textSize="18sp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="40dp" />
+
+    <TextView
+        android:id="@+id/textView_credType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="证件类型:"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_name"
+        android:layout_marginBottom="-55dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="0dp" />
+
+    <TextView
+        android:id="@+id/textView_cred"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="证件号码:"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_credType"
+        android:layout_marginBottom="-55dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="0dp" />
+
+    <TextView
+        android:id="@+id/textView_regist_usrTel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="手机号码:"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_cred"
+        android:layout_marginBottom="-55dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="0dp" />
+
+    <TextView
+        android:id="@+id/textView_regist_usrEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="邮箱地址:"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_regist_usrTel"
+        android:layout_marginBottom="-55dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="0dp" />
+
+    <TextView
+        android:id="@+id/textView_regist_verifyCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="验证Code："
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_regist_usrEmail"
+        android:layout_marginBottom="-55dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="0dp" />
+
+    <TextView
+        android:id="@+id/textView_setPin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="设置密码："
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_regist_verifyCode"
+        android:layout_marginBottom="-55dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="0dp" />
+
+    <TextView
+        android:id="@+id/textView_confirmPin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="确认密码："
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_setPin"
+        android:layout_marginBottom="-55dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="0dp" />
+
+    <EditText
+        android:id="@+id/editText_regist_name"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:text=""
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_name"
+        android:layout_marginBottom="-6dp"
+        android:layout_alignLeft="@id/textView_name"
+        android:layout_marginLeft="85dp"  />
+
+    <Spinner
+        android:id="@+id/spinner_regist_credType"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:entries="@array/credType"
+        android:spinnerMode="dropdown"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_credType"
+        android:layout_marginBottom="-6dp"
+        android:layout_alignLeft="@id/editText_regist_name"
+        android:layout_marginLeft="0dp"/>
+
+    <EditText
+        android:id="@+id/editText_regist_cred"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:ems="10"
+        android:inputType="numberSigned"
+        android:text=""
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_cred"
+        android:layout_marginBottom="-6dp"
+        android:layout_alignLeft="@id/editText_regist_name"
+        android:layout_marginLeft="0dp" />
+
+    <EditText
+        android:id="@+id/editText_regist_usrTel"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:ems="10"
+        android:inputType="numberSigned"
+        android:text=""
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_regist_usrTel"
+        android:layout_marginBottom="-6dp"
+        android:layout_alignLeft="@id/editText_regist_name"
+        android:layout_marginLeft="0dp"
+        android:layout_alignRight="@id/editText_regist_name"
+        android:layout_marginRight="0dp"/>
+
+    <EditText
+        android:id="@+id/editText_regist_usrEmail"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:ems="10"
+        android:inputType="numberSigned"
+        android:text=""
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_regist_usrEmail"
+        android:layout_marginBottom="-6dp"
+        android:layout_alignLeft="@id/editText_regist_name"
+        android:layout_marginLeft="0dp"
+        android:layout_alignRight="@id/editText_regist_name"
+        android:layout_marginRight="0dp"/>
+
+    <EditText
+        android:id="@+id/editText_regist_verifyCode"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:inputType="number"
+        android:textSize="18sp"
+        android:layout_alignBottom="@id/textView_regist_verifyCode"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_regist_name"
+        android:layout_marginLeft="0dp" />
+
+    <Button
+        android:id="@+id/button_regist_send"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@id/editText_regist_verifyCode"
+        android:layout_alignBottom="@id/editText_regist_verifyCode"
+        android:layout_marginLeft="155dp"
+        android:layout_marginBottom="0dp"
+        android:text="发送邮件"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/editText_setPIN"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:inputType="textPassword"
+        android:layout_alignBottom="@id/textView_setPin"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_regist_name"
+        android:layout_marginLeft="0dp" />
+
+    <EditText
+        android:id="@+id/editText_confirmPIN"
+        android:layout_width="150dp"
+        android:layout_height="44dp"
+        android:inputType="textPassword"
+        android:layout_alignBottom="@id/textView_confirmPin"
+        android:layout_marginBottom="-5dp"
+        android:layout_alignLeft="@id/editText_regist_name"
+        android:layout_marginLeft="0dp" />
+
+    <Button
+        android:id="@+id/button_regist_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="确定"
+        android:textSize="20sp"
+        android:layout_alignBottom="@id/editText_confirmPIN"
+        android:layout_marginBottom="-80dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="60dp" />
+
+    <Button
+        android:id="@+id/button_regist_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="取消"
+        android:textSize="20sp"
+        android:layout_alignBottom="@id/button_regist_ok"
+        android:layout_marginBottom="0dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="60dp" />
+
+    <CheckBox
+        android:id="@+id/checkBox_regist_policy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/button_regist_ok"
+        android:layout_marginBottom="-60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:text="同意接受《天谷信息科技用户隐私保护协议》"
+        android:textSize="14sp"
+        android:visibility="invisible"/>
+
+</android.widget.RelativeLayout>
